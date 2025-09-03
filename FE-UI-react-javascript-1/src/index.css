@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "montserrat-regular";
+  src: url("../fonts/montserrat-regular.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/montserrat-regular.woff2") format("woff2"),
+    url("../fonts/montserrat-regular.woff") format("woff"),
+    url("../fonts/montserrat-regular.ttf") format("truetype"),
+    url("../fonts/montserrat-regular.otf") format("opentype"),
+    url("../fonts/montserrat-regular.svg#montserrat-regular") format("svg");
+}
+
+@font-face {
+  font-family: "montserrat-medium";
+  src: url("../fonts/montserrat-medium.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/montserrat-medium.woff2") format("woff2"),
+    url("../fonts/montserrat-medium.woff") format("woff"),
+    url("../fonts/montserrat-medium.ttf") format("truetype"),
+    url("../fonts/montserrat-medium.otf") format("opentype"),
+    url("../fonts/montserrat-medium.svg#montserrat-medium") format("svg");
+}
+
+@font-face {
+  font-family: "montserrat-semibold";
+  src: url("../fonts/montserrat-semibold.eot?#iefix")
+      format("embedded-opentype"),
+    url("../fonts/montserrat-semibold.woff2") format("woff2"),
+    url("../fonts/montserrat-semibold.woff") format("woff"),
+    url("../fonts/montserrat-semibold.ttf") format("truetype"),
+    url("../fonts/montserrat-semibold.otf") format("opentype"),
+    url("../fonts/montserrat-semibold.svg#montserrat-semibold") format("svg");
+}
+
+@font-face {
+  font-family: "montserrat-bold";
+  src: url("../fonts/montserrat-bold.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/montserrat-bold.woff2") format("woff2"),
+    url("../fonts/montserrat-bold.woff") format("woff"),
+    url("../fonts/montserrat-bold.ttf") format("truetype"),
+    url("../fonts/montserrat-bold.otf") format("opentype"),
+    url("../fonts/montserrat-bold.svg#montserrat-bold") format("svg");
+}
+
+:root {
+  --color1: #010d4a;
+  --color2: #b5f5f8;
+
+  --headTitle: 2rem; /*32px*/
+  --subTitle: 1.5rem; /*24px*/
+  --small-subTitle: 1.1125; /*18px*/
+  --description: 1rem; /*16px*/
+  --small-description: 0.875rem; /*14px*/
+  --extra-small-description: 0.75rem; /*12px*/
+
+  --font-montserrat-regular: "montserrat-regular";
+  --font-montserrat-medium: "montserrat-medium";
+  --font-montserrat-semibold: "montserrat-semibold";
+  --font-montserrat-bold: "montserrat-bold";
+}
+
+.bodyWrapper,
+.rootWrapper {
+  height: 100dvh;
+  min-height: 100dvh;
+}
+
+.bodyWrapper {
+  font-family: var(--font-montserrat-regular);
+  font-size: var(--description);
+}
+
+/* 32 */
+.text-headTitle {
+  font-size: var(--headTitle);
+}
+/* 24 */
+.text-subTitle {
+  font-size: var(--subTitle);
+}
+/* 18 */
+.text-small-subTitle {
+  font-size: var(--small-subTitle);
+}
+/* 16 */
+.text-description {
+  font-size: var(--description);
+}
+/* 14 */
+.text-small-description {
+  font-size: var(--small-description);
+}
+/* 12 */
+.text-xx-small-description {
+  font-size: var(--extra-small-description);
+}
+
+.font-montserrat-regular {
+  font-family: var(--font-montserrat-regular), sans-serif;
+  font-weight: 400;
+}
+
+.font-montserrat-medium {
+  font-family: var(--font-montserrat-medium), sans-serif;
+  font-weight: 500;
+}
+
+.font-montserrat-semibold {
+  font-family: var(--font-montserrat-semibold), sans-serif;
+  font-weight: 600;
+}
+
+.font-montserrat-bold {
+  font-family: var(--font-montserrat-bold), sans-serif;
+  font-weight: 700;
+}
+
+.bodyWrapper,
+.rootWrapper {
+  height: 100dvh;
+  min-height: 100dvh;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.spacingContent {
+  padding: 20px 0;
+}
